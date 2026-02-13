@@ -1,2 +1,4 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿// Nombre: Sheyly Michell Turcios 
+// Número de cuenta: 20231930170
+// Curso: Programación Orientada a Objetos
+Console.WriteLine("Hola Mundo");
